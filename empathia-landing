@@ -1,0 +1,8 @@
+cd ruta/a/tu/carpeta/empathia-landing
+
+git init
+git add .
+git commit -m "Primera versión de EmpathIA"
+git remote add origin https://github.com/TUUSUARIO/empathia-landing.git
+git branch -M main
+git push -u origin main
